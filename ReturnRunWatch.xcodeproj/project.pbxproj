@@ -1,0 +1,526 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08C1EFCBC7D0A91242601660 /* InfoPlistAdditions.plist in Resources */ = {isa = PBXBuildFile; fileRef = 699359D10572DABD1CCCFA3E /* InfoPlistAdditions.plist */; };
+		0DA40234D98289769FDED2E3 /* ReturnRunWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DE174EED2F02F0841D0ECE9F /* ReturnRunWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		150BDAFEED94DEFBA7ABF839 /* ActiveDisplayMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D3BF70629C1BA6AF9DA296 /* ActiveDisplayMode.swift */; };
+		36B95A396C1B1AD9EEA73CA8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 49B745970B7C4A59DFC1E063 /* Assets.xcassets */; };
+		568802B54860C68F95A10F5C /* WorkoutPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77E26A1EEA52144707A6668 /* WorkoutPlan.swift */; };
+		6C9F4B13EFFF7189BEF1A1D5 /* RunCompletionLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA9C79487CF6A420E911932 /* RunCompletionLog.swift */; };
+		79418047793374CDE05337AB /* ReturnRunCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDFB22AC20B9CB535946A9E9 /* ReturnRunCompanionApp.swift */; };
+		7C11540B28821FA23026A53A /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25E741B30C0D4EBAB442D636 /* SummaryView.swift */; };
+		802A1A4DF93A6FB6EB0EEED4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CBC1FD3B59B8039AF6B4D54 /* ContentView.swift */; };
+		911854969A9A279CC5A4D256 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C6802A71CBAC7B29308B8FF /* WorkoutManager.swift */; };
+		AE221EFD799BC60753445F2B /* ReturnRunWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF174633FE437907629747FD /* ReturnRunWatchApp.swift */; };
+		E2E2637F7F8E1AEC34E15387 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 76870256D2E8B9E1131F8CF5 /* Assets.xcassets */; };
+		E6701490CFCD09E428ABF7E8 /* PlanStartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC3E9AAAB28DC0FB5DBEECD /* PlanStartView.swift */; };
+		F5EB1C6053B8A4A41013ECE7 /* WorkoutPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77E26A1EEA52144707A6668 /* WorkoutPlan.swift */; };
+		F71018CFDF0CBD1B500FC722 /* CompanionStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B09E5CE3295C333A4873E095 /* CompanionStatusView.swift */; };
+		F7D5EAE1DE2FBB7A446007AE /* RunSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93F474CBD0C68A7CADE176F /* RunSessionView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		67E0DA9E0E1A2BEE5FABE945 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8EA06A7FB452A219A43A94ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 069585FE5AEA01EE14B88849;
+			remoteInfo = ReturnRunWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8BDA3C77B08B62CF1FAFE026 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				0DA40234D98289769FDED2E3 /* ReturnRunWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		079D01021D57E9C53269AA46 /* ReturnRun.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ReturnRun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CBC1FD3B59B8039AF6B4D54 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		25E741B30C0D4EBAB442D636 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		2BC3E9AAAB28DC0FB5DBEECD /* PlanStartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanStartView.swift; sourceTree = "<group>"; };
+		35D3BF70629C1BA6AF9DA296 /* ActiveDisplayMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveDisplayMode.swift; sourceTree = "<group>"; };
+		3C6802A71CBAC7B29308B8FF /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		49B745970B7C4A59DFC1E063 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5CC761609714F224D8B89BC5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		699359D10572DABD1CCCFA3E /* InfoPlistAdditions.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = InfoPlistAdditions.plist; sourceTree = "<group>"; };
+		6A0B0DE84FE6AA47659FF22C /* ReturnRunWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ReturnRunWatch.entitlements; sourceTree = "<group>"; };
+		76870256D2E8B9E1131F8CF5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B09E5CE3295C333A4873E095 /* CompanionStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionStatusView.swift; sourceTree = "<group>"; };
+		B7FA565FDD4E062A37651DAD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BF174633FE437907629747FD /* ReturnRunWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReturnRunWatchApp.swift; sourceTree = "<group>"; };
+		C77E26A1EEA52144707A6668 /* WorkoutPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlan.swift; sourceTree = "<group>"; };
+		C93F474CBD0C68A7CADE176F /* RunSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunSessionView.swift; sourceTree = "<group>"; };
+		CDFB22AC20B9CB535946A9E9 /* ReturnRunCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReturnRunCompanionApp.swift; sourceTree = "<group>"; };
+		DAA9C79487CF6A420E911932 /* RunCompletionLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunCompletionLog.swift; sourceTree = "<group>"; };
+		DE174EED2F02F0841D0ECE9F /* ReturnRunWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReturnRunWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		001100EF8A44186DD69B1A9D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				76870256D2E8B9E1131F8CF5 /* Assets.xcassets */,
+				B7FA565FDD4E062A37651DAD /* Info.plist */,
+				699359D10572DABD1CCCFA3E /* InfoPlistAdditions.plist */,
+				6A0B0DE84FE6AA47659FF22C /* ReturnRunWatch.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		02A1E49EA13739B87691B067 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				079D01021D57E9C53269AA46 /* ReturnRun.app */,
+				DE174EED2F02F0841D0ECE9F /* ReturnRunWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		58518C9EA81DB01F0369975C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				35D3BF70629C1BA6AF9DA296 /* ActiveDisplayMode.swift */,
+				0CBC1FD3B59B8039AF6B4D54 /* ContentView.swift */,
+				2BC3E9AAAB28DC0FB5DBEECD /* PlanStartView.swift */,
+				C93F474CBD0C68A7CADE176F /* RunSessionView.swift */,
+				25E741B30C0D4EBAB442D636 /* SummaryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7EB14B905516A30640B25BF4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				49B745970B7C4A59DFC1E063 /* Assets.xcassets */,
+				5CC761609714F224D8B89BC5 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8C1B7D4755BAA5D790AF7117 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DAA9C79487CF6A420E911932 /* RunCompletionLog.swift */,
+				C77E26A1EEA52144707A6668 /* WorkoutPlan.swift */,
+			);
+			name = Models;
+			path = ReturnRunWatchApp/Models;
+			sourceTree = "<group>";
+		};
+		94617C861859060C28E39868 /* ReturnRunCompanionApp */ = {
+			isa = PBXGroup;
+			children = (
+				B09E5CE3295C333A4873E095 /* CompanionStatusView.swift */,
+				CDFB22AC20B9CB535946A9E9 /* ReturnRunCompanionApp.swift */,
+				7EB14B905516A30640B25BF4 /* Resources */,
+			);
+			path = ReturnRunCompanionApp;
+			sourceTree = "<group>";
+		};
+		ADBC4C62A08C5BD3FF0624FB = {
+			isa = PBXGroup;
+			children = (
+				8C1B7D4755BAA5D790AF7117 /* Models */,
+				94617C861859060C28E39868 /* ReturnRunCompanionApp */,
+				FFA45739F7BBD1CD9EB5E0FE /* ReturnRunWatchApp */,
+				02A1E49EA13739B87691B067 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CB882C3776E8AF5F59989041 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3C6802A71CBAC7B29308B8FF /* WorkoutManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FFA45739F7BBD1CD9EB5E0FE /* ReturnRunWatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				BF174633FE437907629747FD /* ReturnRunWatchApp.swift */,
+				8C1B7D4755BAA5D790AF7117 /* Models */,
+				001100EF8A44186DD69B1A9D /* Resources */,
+				CB882C3776E8AF5F59989041 /* Services */,
+				58518C9EA81DB01F0369975C /* Views */,
+			);
+			path = ReturnRunWatchApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		069585FE5AEA01EE14B88849 /* ReturnRunWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92A3192658D2D96A8182A456 /* Build configuration list for PBXNativeTarget "ReturnRunWatch" */;
+			buildPhases = (
+				DF13D6685BD715EFF5D4669C /* Sources */,
+				EDB014D8C06E8F3EA8BFAEAA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReturnRunWatch;
+			packageProductDependencies = (
+			);
+			productName = ReturnRunWatch;
+			productReference = DE174EED2F02F0841D0ECE9F /* ReturnRunWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		950591F7FF80948BC0642EEB /* ReturnRun */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9720262CE0D65242F31DA3D0 /* Build configuration list for PBXNativeTarget "ReturnRun" */;
+			buildPhases = (
+				2DA29319159EE7F2772D8268 /* Sources */,
+				43E0D47312B8885B2D531BF5 /* Resources */,
+				8BDA3C77B08B62CF1FAFE026 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08CB5A5FE6BC6A5EDB388E57 /* PBXTargetDependency */,
+			);
+			name = ReturnRun;
+			packageProductDependencies = (
+			);
+			productName = ReturnRun;
+			productReference = 079D01021D57E9C53269AA46 /* ReturnRun.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8EA06A7FB452A219A43A94ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					069585FE5AEA01EE14B88849 = {
+						DevelopmentTeam = ABCDE12345;
+						ProvisioningStyle = Automatic;
+					};
+					950591F7FF80948BC0642EEB = {
+						DevelopmentTeam = ABCDE12345;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A92A4FAE55F2FCF6A382AE69 /* Build configuration list for PBXProject "ReturnRunWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ADBC4C62A08C5BD3FF0624FB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 02A1E49EA13739B87691B067 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				950591F7FF80948BC0642EEB /* ReturnRun */,
+				069585FE5AEA01EE14B88849 /* ReturnRunWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		43E0D47312B8885B2D531BF5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36B95A396C1B1AD9EEA73CA8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDB014D8C06E8F3EA8BFAEAA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2E2637F7F8E1AEC34E15387 /* Assets.xcassets in Resources */,
+				08C1EFCBC7D0A91242601660 /* InfoPlistAdditions.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2DA29319159EE7F2772D8268 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F71018CFDF0CBD1B500FC722 /* CompanionStatusView.swift in Sources */,
+				79418047793374CDE05337AB /* ReturnRunCompanionApp.swift in Sources */,
+				568802B54860C68F95A10F5C /* WorkoutPlan.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF13D6685BD715EFF5D4669C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				150BDAFEED94DEFBA7ABF839 /* ActiveDisplayMode.swift in Sources */,
+				802A1A4DF93A6FB6EB0EEED4 /* ContentView.swift in Sources */,
+				E6701490CFCD09E428ABF7E8 /* PlanStartView.swift in Sources */,
+				AE221EFD799BC60753445F2B /* ReturnRunWatchApp.swift in Sources */,
+				6C9F4B13EFFF7189BEF1A1D5 /* RunCompletionLog.swift in Sources */,
+				F7D5EAE1DE2FBB7A446007AE /* RunSessionView.swift in Sources */,
+				7C11540B28821FA23026A53A /* SummaryView.swift in Sources */,
+				911854969A9A279CC5A4D256 /* WorkoutManager.swift in Sources */,
+				F5EB1C6053B8A4A41013ECE7 /* WorkoutPlan.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		08CB5A5FE6BC6A5EDB388E57 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 069585FE5AEA01EE14B88849 /* ReturnRunWatch */;
+			targetProxy = 67E0DA9E0E1A2BEE5FABE945 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3B6B55B2BF02AD5DBE639FE6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ReturnRunWatchApp/Resources/ReturnRunWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABCDE12345;
+				INFOPLIST_FILE = ReturnRunWatchApp/Resources/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.returnrun.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		5045A9185EE735A03225B703 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ReturnRunWatchApp/Resources/ReturnRunWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABCDE12345;
+				INFOPLIST_FILE = ReturnRunWatchApp/Resources/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.returnrun.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		7FD5D57711CDAFE75F1F6D46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABCDE12345;
+				INFOPLIST_FILE = ReturnRunCompanionApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.returnrun;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		987C5EC51E1901DA652733AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABCDE12345;
+				INFOPLIST_FILE = ReturnRunCompanionApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.returnrun;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DD66BA92B07E57F220CF7040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		EAB8DB03C26980A110C0C529 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		92A3192658D2D96A8182A456 /* Build configuration list for PBXNativeTarget "ReturnRunWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B6B55B2BF02AD5DBE639FE6 /* Debug */,
+				5045A9185EE735A03225B703 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9720262CE0D65242F31DA3D0 /* Build configuration list for PBXNativeTarget "ReturnRun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				987C5EC51E1901DA652733AE /* Debug */,
+				7FD5D57711CDAFE75F1F6D46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A92A4FAE55F2FCF6A382AE69 /* Build configuration list for PBXProject "ReturnRunWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD66BA92B07E57F220CF7040 /* Debug */,
+				EAB8DB03C26980A110C0C529 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8EA06A7FB452A219A43A94ED /* Project object */;
+}

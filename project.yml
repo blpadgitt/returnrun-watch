@@ -1,0 +1,59 @@
+name: ReturnRunWatch
+options:
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+settings:
+  base:
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  ReturnRun:
+    type: application
+    platform: iOS
+    sources:
+      - ReturnRunCompanionApp
+      - ReturnRunWatchApp/Models/WorkoutPlan.swift
+    dependencies:
+      - target: ReturnRunWatch
+        embed: true
+    info:
+      path: ReturnRunCompanionApp/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: ReturnRun
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        NSLocationWhenInUseUsageDescription: ReturnRun uses iPhone GPS to show live distance, pace, and route data.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.returnrun
+        INFOPLIST_FILE: ReturnRunCompanionApp/Resources/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ABCDE12345
+        TARGETED_DEVICE_FAMILY: 1
+  ReturnRunWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - ReturnRunWatchApp
+    info:
+      path: ReturnRunWatchApp/Resources/Info.plist
+      properties:
+        WKApplication: true
+        WKBackgroundModes:
+          - workout-processing
+        WKCompanionAppBundleIdentifier: com.example.returnrun
+        NSHealthShareUsageDescription: ReturnRun reads heart rate during guided runs.
+        NSHealthUpdateUsageDescription: ReturnRun saves guided run workouts to Health.
+        NSLocationWhenInUseUsageDescription: ReturnRun records your route during guided outdoor runs.
+    entitlements:
+      path: ReturnRunWatchApp/Resources/ReturnRunWatch.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.returnrun.watch
+        INFOPLIST_FILE: ReturnRunWatchApp/Resources/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ABCDE12345
